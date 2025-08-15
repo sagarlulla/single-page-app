@@ -1,0 +1,11 @@
+{
+        "name": "spa",
+        "type": "commonjs",
+        "packageManager": "yarn@3.2.0",
+        "scripts": {
+                "dev": "node server.js"
+        },
+        "dependencies": {
+                "express": "^4.17.3"
+        }
+}
